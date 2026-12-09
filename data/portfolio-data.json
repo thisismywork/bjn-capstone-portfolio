@@ -1,0 +1,136 @@
+{
+  "profile": {
+    "name": "Brian Joseph Njoroge",
+    "subtitle": "BSc. Business Information Technology (BBIT) Finalist | Network Operations & Embedded Systems Builder",
+    "bio": "Grounded in enterprise network operations from my attachment at JKUAT's ISS department and driven by hands-on builds like Safe Beacon (embedded emergency alert hardware) and ElimuBora (primary school records software), I turn complex technical architecture into accessible everyday impact.",
+    "program": "Bachelor of Business Information Technology (BBIT)",
+    "university": "[Insert Your University Name]",
+    "regNumber": "[Insert Registration Number]",
+    "graduation": "June / July 2027"
+  },
+  "checklist": [
+    { "id": "d1", "code": "(i)", "title": "Trilingual Resume", "desc": "English, Kiswahili Sanifu & Gĩkũyũ", "done": true },
+    { "id": "d2", "code": "(ii)", "title": "Autobiographical Essay", "desc": "20 to 30 pages formatted PDF", "done": false },
+    { "id": "d3", "code": "(iii)", "title": "Autobiography Presentation", "desc": "18-slide visual timeline deck", "done": false },
+    { "id": "d4", "code": "(iv)", "title": "Video 1: Field Innovation", "desc": "20-min Safe Beacon video + 3 abstracts", "done": false },
+    { "id": "d5", "code": "(v)", "title": "Deck 1: Field Innovation", "desc": "Safe Beacon companion slide deck", "done": false },
+    { "id": "d6", "code": "(vi)", "title": "Video 2: Culture & Gender", "desc": "20-min Ũrũmwe & Gender Awareness + 3 abstracts", "done": false },
+    { "id": "d7", "code": "(vii)", "title": "Deck 2: Culture & BBIT", "desc": "Ngwatio to Agile/Open-Source Collaboration", "done": false },
+    { "id": "d8", "code": "(viii)", "title": "Video 3: Modern Challenge", "desc": "20-min ElimuBora solution + 3 abstracts", "done": false },
+    { "id": "d9", "code": "(ix)", "title": "Photographic Essay", "desc": "12–18 original photos with captions", "done": false },
+    { "id": "d10", "code": "(x)", "title": "5 Online Accounts", "desc": "Curated professional digital footprint", "done": false }
+  ],
+  "resumes": {
+    "en": {
+      "label": "English Version",
+      "pdfUrl": "assets/docs/01_BJN_Resume_EN.pdf",
+      "content": "BRIAN JOSEPH NJOROGE\nJuja, Kiambu County, Kenya | +254 7XX XXX XXX | brian.njoroge@email.com\n\nPROFESSIONAL SUMMARY\nDetail-oriented Bachelor of Business Information Technology (BBIT) finalist (expected graduation June/July 2027) combining enterprise networking experience from JKUAT's ISS department with hands-on software and embedded systems builds (Safe Beacon & ElimuBora).\n\nEDUCATION\n• BSc. Business Information Technology (BBIT) — [University Name] (Expected June/July 2027)\n• KCSE — Chania High School\n• KCPE — Kiaora Primary School, Juja\n\nEXPERIENCE\n• ICT & Network Operations Attachee — JKUAT Information Systems & Services (ISS) Department\n\nKEY PROJECTS\n• Safe Beacon: Embedded IoT emergency alert system for low-latency safety response.\n• ElimuBora: Indigenous primary school administration platform for enrollment, digital registers, and class promotion."
+    },
+    "sw": {
+      "label": "Kiswahili Version (Kiswahili Sanifu)",
+      "pdfUrl": "assets/docs/01_BJN_Resume_SW.pdf",
+      "content": "BRIAN JOSEPH NJOROGE\nJuja, Kaunti ya Kiambu, Kenya | +254 7XX XXX XXX | brian.njoroge@email.com\n\nMUHTASARI WA KITAALUMA\nMwanafunzi wa mwaka wa mwisho wa Shahada ya Teknolojia ya Habari za Biashara (BBIT) mwenye uzoefu katika Idara ya ISS (JKUAT) na uundaji wa mifumo ya Safe Beacon na ElimuBora.\n\nELIMU\n• Shahada ya BBIT — [Jina la Chuo Kikuu]\n• KCSE — Shule ya Upili ya Chania\n• KCPE — Shule ya Msingi ya Kiaora, Juja\n\nMIRADI MUHIMU\n• Safe Beacon: Mfumo-pachikwa wa tahadhari ya dharura.\n• ElimuBora: Mfumo wa kidijitali wa usimamizi wa shule za msingi."
+    },
+    "ki": {
+      "label": "Gĩkũyũ Version",
+      "pdfUrl": "assets/docs/01_BJN_Resume_KI.pdf",
+      "content": "BRIAN JOSEPH NJOROGE\nJuja, Kaũntĩ ya Kiambu, Kenya | +254 7XX XXX XXX | brian.njoroge@email.com\n\nŨHORO MŨKUHĨ WA KĨWĨRA\nMũrutwo wa mwaka wa mũico wa Ndigirii ya BBIT ũrĩ na ũmenyeru wa wĩra kuuma rũhonge-inĩ rwa ISS (JKUAT) na ũũmbi wa mĩbango ya Safe Beacon na ElimuBora.\n\nGĨTHOMO\n• Ndigirii ya BBIT — [Rĩĩtwa rĩa Yunibacitĩ]\n• KCSE — Cukuru ya Thekondarĩ ya Chania\n• KCPE — Cukuru ya Mũthingi ya Kiaora, Juja\n\nMĨBANGO MĨNENE\n• Safe Beacon: Mũtaratara wa kĩĩkĩerekironiki wa kũheana mũkaana wa ũgwati.\n• ElimuBora: Burogiramu ya gũteithia cukuru cia mũthingi kwandĩkithia na kũhaicia arutwo."
+    }
+  },
+  "essay": {
+    "title": "From Five Kilometers on Two Wheels to Building Digital Infrastructure",
+    "pageCount": 25,
+    "pdfUrl": "assets/docs/02_BJN_Autobiographical_Essay.pdf",
+    "chapters": [
+      { "name": "Front Matter: Title, TOC & Preface (2 pp.)", "done": false },
+      { "name": "Ch. 1: Murang'a Roots, Juja & Ũrũmwe (4 pp.)", "done": false },
+      { "name": "Ch. 2: Kiaora Primary & Chania High School (4 pp.)", "done": false },
+      { "name": "Ch. 3: BBIT Journey & JKUAT ISS Attachment (5 pp.)", "done": false },
+      { "name": "Ch. 4: Defining Trials, Ethics & Personal Philosophy (4 pp.)", "done": false },
+      { "name": "Ch. 5: Safe Beacon, ElimuBora & 10-Year Vision (4 pp.)", "done": false },
+      { "name": "Appendices & Visual Milestones (2 pp.)", "done": false }
+    ]
+  },
+  "presentations": [
+    {
+      "id": "deck1",
+      "code": "Deliverable (iii)",
+      "title": "Autobiographical Journey Deck",
+      "desc": "18-slide visual timeline linking Juja roots, Kiaora Primary, Chania High, JKUAT ISS, and BBIT innovations.",
+      "url": "assets/docs/03_BJN_Autobiography_Deck.pdf",
+      "status": "In Progress"
+    },
+    {
+      "id": "deck2",
+      "code": "Deliverable (v)",
+      "title": "Field Innovation: Embedded IoT & Safe Beacon",
+      "desc": "16-slide technical & business architecture deck synchronized with Video 1.",
+      "url": "assets/docs/05_BJN_SafeBeacon_Deck.pdf",
+      "status": "In Progress"
+    },
+    {
+      "id": "deck3",
+      "code": "Deliverable (vii)",
+      "title": "African Culture & BBIT: From Ngwatio to Agile",
+      "desc": "Demonstrating how indigenous Gĩkũyũ communal governance models strengthen modern IT teams and software delivery.",
+      "url": "assets/docs/07_BJN_Culture_BBIT_Deck.pdf",
+      "status": "In Progress"
+    }
+  ],
+  "videos": {
+    "video1": {
+      "title": "Deliverable (iv): Embedded IoT Systems for Real-Time Emergency Response (Safe Beacon)",
+      "youtubeUrl": "",
+      "abstracts": {
+        "en": "Rapid urbanization and complex institutional environments demand reliable, low-latency emergency alert mechanisms. Drawing on network infrastructure experience from JKUAT ISS and the Safe Beacon prototype, this presentation analyzes how microcontroller-based alert nodes, resilient Wi-Fi/GSM fallback communication, and centralized dashboards compress emergency response times from minutes to seconds.",
+        "sw": "Ukuaji wa kasi wa miji na taasisi umeongeza hitaji la mifumo thabiti ya tahadhari ya dharura. Kwa kutumia uzoefu wa mitandao katika JKUAT ISS na mradi wa Safe Beacon, wasilisho hili linaeleza jinsi vifaa vya microcontroller na mitandao thabiti vinavyopunguza muda wa kuitikia dharura kutoka dakika hadi sekunde.",
+        "ki": "Ũkũri wa mĩciĩ mĩnene nĩkuongereire bata wa mĩtaratara ya ihenya ya kũheana mũkaana wa ũgwati. Kũgerera ũmenyeru wa JKUAT ISS na mũbango wa Safe Beacon, mũrango ũyũ ũronania ũrĩa tũcĩni twa kĩĩkĩerekironiki na mĩtambũrũko ya intaneti ikuhĩhagia ihinda rĩa ũteithio kuuma ndagĩka nginya sekondi."
+      },
+      "script": "[00:00 - 02:30] SEGMENT 1: THE HOOK & FRAMING\nImagine 8:30 PM on a quiet weekday in Juja. An emergency strikes. What stands between tragedy and rescue? Seconds. [PAUSE]\nIntroduce yourself (Brian Joseph Njoroge, BBIT Finalist) and state the 5-part roadmap.\n\n[02:30 - 06:30] SEGMENT 2: EMBEDDED IoT IN BBIT\nDefine Embedded Systems + IoT. Explain why BBIT bridges hardware sensors with business databases, escalation workflows, and decision intelligence. [PAUSE]\n\n[06:30 - 11:30] SEGMENT 3: SAFE BEACON 4-LAYER ARCHITECTURE\n1. Perception/Trigger Layer (tactile button + debounce + sensors)\n2. Network Layer (Wi-Fi/MQTT primary + GSM/SMS fallback learned from JKUAT ISS uptime realities)\n3. Processing Layer (Database logging + 30-second escalation logic)\n4. Action Layer (Responder dashboard + LED confirmation pulse). [PAUSE]\n\n[11:30 - 15:30] SEGMENT 4: KENYAN FEASIBILITY & ETHICS\nCover power backup (deep-sleep + Li-ion), anti-false-alarm design, Hardware+SaaS affordability, and Kenya Data Protection Act (2019) compliance.\n\n[15:30 - 18:15] SEGMENT 5: LIVE SCENARIO WALKTHROUGH\nTrace Second 0 to Second 12 in a Juja hostel/residential block, plus post-incident analytics.\n\n[18:15 - 20:00] SEGMENT 6: SYNTHESIS & CLOSE\nTie Safe Beacon back to ũrũmwe—nobody should face an emergency alone. Hold eye contact for 3 seconds."
+    },
+    "video2": {
+      "title": "Deliverable (vi): Gĩkũyũ Ũrũmwe, Ngwatio & the Imperative of Gender Awareness",
+      "youtubeUrl": "",
+      "abstracts": {
+        "en": "This presentation examines Gĩkũyũ communal solidarity (ũrũmwe) and cooperative mutual aid (ngwatio), illustrating their enduring value in modern Africa. Moving beyond nostalgia, it critically evaluates the importance of gender awareness in African society—showing how dismantling patriarchal barriers and rigid stereotypes strengthens communities economically, socially, and technologically.",
+        "sw": "Wasilisho hili linachambua nguzo ya utamaduni wa Wakikuyu ya ũrũmwe na ngwatio, likionyesha umuhimu wake leo. Zaidi ya historia, linajadili kwa kina umuhimu wa uelewa wa masuala ya kijinsia katika jamii ya Kiafrika ili kuhakikisha ushirikishwaji wenye haki katika uchumi, uongozi, na teknolojia.",
+        "ki": "Mũrango ũyũ ũrathuthuria ũndũire wa Agĩkũyũ wa ũrũmwe na ngwatio hamwe na bata wa ũmenyo wa ũigananu wa arũme na atumia (gender awareness) thĩinĩ wa mũingĩ wa Afrika, ũkĩonania atĩ ũrũmwe wa ma ũkũraga rĩrĩa andũ othe maheo mweke mũigananu."
+      },
+      "script": "[00:00 - 02:30] SEGMENT 1: HOOK & PROVERB\nOpen with 'Kĩara kĩmwe gĩtiũragaga ndaa'. Contrast modern urban isolation with Murang'a/Juja communal harmony. [PAUSE]\n\n[02:30 - 06:30] SEGMENT 2: ŨRŨMWE & NGWATIO AS SOCIAL INFRASTRUCTURE\nExplain rotating community labor, economic multiplier, indigenous social insurance (chamas/Saccos), restorative conflict resolution, and intergenerational mentorship.\n\n[06:30 - 12:30] SEGMENT 3: IMPORTANCE OF GENDER AWARENESS IN AFRICAN SOCIETY\nDefine gender awareness critically. Acknowledge historical contributions AND colonial/patriarchal exclusions. Cover 4 pillars: Economic unlocking, inclusive governance, liberating BOTH women and men from harmful stereotypes, and protecting safety/dignity. [PAUSE]\n\n[12:30 - 16:00] SEGMENT 4: UPGRADING CULTURE WITH EQUITY\nDomestic ngwatio, women in STEM/BBIT design teams, and digital women's investment chamas.\n\n[16:00 - 18:30] SEGMENT 5: PRACTICAL YOUTH ACTIONS\nAudit bias, build inclusive mentorship in Juja/Murang'a, design inclusive software, and engage elders respectfully.\n\n[18:30 - 20:00] SEGMENT 6: CLOSING\nSolidarity without gender awareness is incomplete—together we fly with both wings."
+    },
+    "video3": {
+      "title": "Deliverable (viii): Digitizing Primary School Administration Through ElimuBora",
+      "youtubeUrl": "",
+      "abstracts": {
+        "en": "While Kenya leads in mobile finance, many primary schools still rely on fragile hard-copy registers and manual annual promotions. Drawing from lived experience at Kiaora Primary School, this presentation diagnoses the administrative digitization gap and presents ElimuBora—an indigenous database system consolidating enrollment, digital attendance, and one-click class promotion.",
+        "sw": "Licha ya maendeleo ya kidijitali nchini Kenya, shule nyingi za msingi bado zinategemea madaftari ya karatasi. Kwa kutumia uzoefu wa Shule ya Msingi ya Kiaora, wasilisho hili linatambulisha ElimuBora—programu ya kizalendo inayounganisha usajili, mahudhurio ya kidijitali, na upandishaji wa madarasa katika hifadhidata moja.",
+        "ki": "O na gũtuĩka tekinolojia nĩĩkũrĩte Kenya, cukuru nyingĩ cia mũthingi no ihũthagĩra mabuku ma maratathi. Kũgerera ũmenyeru wa Cukuru ya Kiaora, mũrango ũyũ ũronania ElimuBora—burogiramu ya kũnyitithania kwandĩkithia arutwo, digital register, na kũhaicia arutwo kĩrathi kĩngĩ."
+      },
+      "script": "[00:00 - 02:30] SEGMENT 1: HOOK FROM KIAORA PRIMARY\nRecall the 5km commute to Kiaora Primary and teachers manually calling 50-name paper registers. Contrast Silicon Savannah with analog school cabinets. [PAUSE]\n\n[02:30 - 07:00] SEGMENT 2: DIAGNOSING THE 5 PAIN POINTS\nTeacher burnout/lost instructional time, fragile lost records, invisible truancy patterns, January class-promotion chaos, and overpriced foreign school ERPs.\n\n[07:00 - 13:00] SEGMENT 3: INSIDE ELIMUBORA (4 MODULES)\n1. Single-entry Student Enrollment\n2. Smart Digital Attendance + Truancy Early Warnings\n3. One-Click Auditable Annual Class Promotion\n4. Centralized Reporting & Role-Based Access Control (RBAC). [PAUSE]\n\n[13:00 - 16:30] SEGMENT 4: REAL-WORLD KENYAN FEASIBILITY\nOffline-first LAN deployment, intuitive UI with phased teacher onboarding, affordable open-source pricing, and Data Protection Act (2019) safeguards for minors.\n\n[16:30 - 18:30] SEGMENT 5: MEASURABLE IMPACT\n3–5 hours saved per teacher monthly, zero lost records, rapid truancy intervention, and clean planning analytics.\n\n[18:30 - 20:00] SEGMENT 6: CLOSING\nLocal technologists who lived the problem build the best solutions. Digitizing a register strengthens a generation."
+    }
+  },
+  "photoEssay": {
+    "theme": "\"The Last Mile of Connectivity\" — Documenting how schools, youth, and small businesses in Juja/Kiambu bridge daily analog-to-digital gaps.",
+    "photos": [
+      {
+        "id": "p1",
+        "title": "01. Establishing Shot — Morning Commute Along Kiaora Road",
+        "url": "",
+        "caption": "Five kilometers separate rural residential plots from local primary schools in Juja constituency. Replace this sample card with your original high-resolution photograph and 50–80 word analytical caption."
+      },
+      {
+        "id": "p2",
+        "title": "02. The Human Element — Local Digital Enterprise",
+        "url": "",
+        "caption": "Small cybercafés and mobile-money agents serve as critical last-mile hubs where everyday citizens access government portals, education services, and digital commerce."
+      }
+    ]
+  },
+  "onlineAccounts": [
+    { "platform": "LinkedIn", "handle": "linkedin.com/in/brian-joseph-njoroge", "url": "https://linkedin.com", "purpose": "Executive career profile, JKUAT ISS attachment & project showcase", "active": true },
+    { "platform": "YouTube (Vlog)", "handle": "@BrianNjorogeBBIT", "url": "https://youtube.com", "purpose": "Hosts all three 20-minute Capstone video presentations & channel intro", "active": false },
+    { "platform": "Tech Blog (Medium)", "handle": "medium.com/@briannjoroge", "url": "https://medium.com", "purpose": "Long-form technical essays on Safe Beacon, ElimuBora & African tech", "active": false },
+    { "platform": "X (Twitter)", "handle": "@BrianNjorogeTech", "url": "https://x.com", "purpose": "Industry commentary threads, networking insights & photo essay highlights", "active": false },
+    { "platform": "WhatsApp Business", "handle": "+254 7XX XXX XXX", "url": "https://wa.me/", "purpose": "Professional ICT consulting catalog, bio & portfolio quick-links", "active": false }
+  ]
+}

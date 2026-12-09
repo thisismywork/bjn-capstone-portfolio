@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brian Joseph Njoroge | BBIT Capstone Portfolio</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@500;600;700;800&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="mode-workspace">
+  <div class="app-shell">
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="sidebar" aria-label="Portfolio Navigation">
+      <div class="brand-block">
+        <div class="monogram">BJN</div>
+        <div>
+          <h1 class="brand-name">Brian J. Njoroge</h1>
+          <p class="brand-sub">BBIT Capstone Hub</p>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-btn active" data-section="overview">00. Portfolio Index</button>
+        <button class="nav-btn" data-section="resumes">01. Trilingual Resumes</button>
+        <button class="nav-btn" data-section="essay">02. Autobiography (20–30p)</button>
+        <button class="nav-btn" data-section="presentations">03. Slide Decks (iii, v, vii)</button>
+        <button class="nav-btn" data-section="videos">04. Videos & Teleprompter</button>
+        <button class="nav-btn" data-section="photo-essay">05. Photographic Essay</button>
+        <button class="nav-btn" data-section="digital-presence">06. 5 Online Accounts</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="progress-summary">
+          <span>Portfolio Readiness</span>
+          <strong id="readinessPercent">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div id="readinessBar" class="progress-fill"></div>
+        </div>
+
+        <div class="sidebar-actions workspace-only">
+          <button id="exportJsonBtn" class="btn btn-gold btn-sm">Export JSON Backup</button>
+          <label class="btn btn-outline btn-sm file-label">
+            Import JSON
+            <input type="file" id="importJsonInput" accept=".json" hidden />
+          </label>
+          <button id="resetDataBtn" class="btn btn-danger-outline btn-sm">Reset Defaults</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT WORKSPACE -->
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="topbar-meta">
+          <span class="badge-unit">IGS 4101 / 4202</span>
+          <span class="tagline">Community-Rooted Digital Transformation</span>
+        </div>
+
+        <div class="topbar-controls">
+          <span id="saveIndicator" class="save-indicator">Saved</span>
+          <button id="modeToggleBtn" class="btn btn-navy btn-sm">
+            Switch to Examiner View
+          </button>
+        </div>
+      </header>
+
+      <main id="contentArea" class="content-area">
+        <!-- SECTION 00: OVERVIEW -->
+        <section id="section-overview" class="view-section active">
+          <div class="hero-banner">
+            <div class="hero-text">
+              <p class="eyebrow">EXTENDED MULTIMEDIA SELF-PORTRAIT</p>
+              <h2 id="heroName">Brian Joseph Njoroge</h2>
+              <p id="heroSubtitle" class="hero-sub"></p>
+              <p id="heroBio" class="hero-bio"></p>
+            </div>
+            <div class="hero-meta-card">
+              <div><label>Program</label><input type="text" data-profile="program" class="editable-input" /></div>
+              <div><label>University</label><input type="text" data-profile="university" class="editable-input" /></div>
+              <div><label>Reg. Number</label><input type="text" data-profile="regNumber" class="editable-input" /></div>
+              <div><label>Expected Graduation</label><input type="text" data-profile="graduation" class="editable-input" /></div>
+            </div>
+          </div>
+
+          <h3 class="section-heading">Master 10-Deliverable Checklist</h3>
+          <div id="checklistGrid" class="checklist-grid"></div>
+        </section>
+
+        <!-- SECTION 01: TRILINGUAL RESUMES -->
+        <section id="section-resumes" class="view-section">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Deliverable (i): Trilingual Resume</h2>
+              <p class="section-desc">English, Kiswahili Sanifu, and Gĩkũyũ — identical structure across all three versions.</p>
+            </div>
+            <div class="tab-group" id="resumeLangTabs">
+              <button class="tab-btn active" data-lang="en">English</button>
+              <button class="tab-btn" data-lang="sw">Kiswahili</button>
+              <button class="tab-btn" data-lang="ki">Gĩkũyũ</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-toolbar">
+              <span id="resumeLangLabel" class="pill-teal">English Version</span>
+              <div class="toolbar-actions">
+                <a id="resumePdfLink" href="#" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Open PDF</a>
+                <button id="printResumeBtn" class="btn btn-navy btn-sm">Print / Save PDF</button>
+              </div>
+            </div>
+
+            <div class="workspace-only form-row">
+              <label for="resumePdfInput">Resume PDF Path or URL (e.g., <code>assets/docs/01_BJN_Resume_EN.pdf</code>)</label>
+              <input type="text" id="resumePdfInput" class="form-control" placeholder="Paste file path or Google Drive/PDF URL" />
+            </div>
+
+            <textarea id="resumeEditor" class="editor-area workspace-only" rows="18"></textarea>
+            <article id="resumePreview" class="formatted-doc examiner-only"></article>
+          </div>
+        </section>
+
+        <!-- SECTION 02: AUTOBIOGRAPHICAL ESSAY -->
+        <section id="section-essay" class="view-section">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Deliverable (ii): Autobiographical Essay</h2>
+              <p class="section-desc">Strict compliance range: 20 to 30 pages (12pt font, 1.5 spacing, 1-inch margins).</p>
+            </div>
+            <div id="pageComplianceBadge" class="compliance-badge">Checking pages...</div>
+          </div>
+
+          <div class="grid-two">
+            <div class="card">
+              <h3>Document Controls & Page Tracker</h3>
+              <div class="form-row">
+                <label for="essayTitleInput">Essay Title</label>
+                <input type="text" id="essayTitleInput" class="form-control editable-input" />
+              </div>
+              <div class="form-row">
+                <label for="essayPagesInput">Current Page Count (Target: 24–27 pages)</label>
+                <input type="number" id="essayPagesInput" min="0" max="60" class="form-control editable-input" />
+              </div>
+              <div class="form-row workspace-only">
+                <label for="essayPdfInput">Essay PDF Link / Local Path</label>
+                <input type="text" id="essayPdfInput" class="form-control" placeholder="assets/docs/02_BJN_Autobiographical_Essay.pdf" />
+              </div>
+              <a id="essayPdfLink" href="#" target="_blank" rel="noopener" class="btn btn-gold">Open Full Essay PDF</a>
+            </div>
+
+            <div class="card">
+              <h3>Chapter Blueprint & Progress</h3>
+              <div id="essayChaptersList" class="chapter-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 03: PRESENTATIONS -->
+        <section id="section-presentations" class="view-section">
+          <h2 class="section-title">Deliverables (iii), (v) & (vii): Slide Presentations</h2>
+          <p class="section-desc">PowerPoint, Prezi, or Keynote decks aligned to the Ridge & Beacon brand kit.</p>
+          <div id="decksGrid" class="decks-grid"></div>
+        </section>
+
+        <!-- SECTION 04: VIDEOS & 20-MIN TELEPROMPTER -->
+        <section id="section-videos" class="view-section">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Deliverables (iv), (vi) & (viii): 20-Minute Video Presentations</h2>
+              <p class="section-desc">Each presentation pairs a 20-minute video with trilingual abstracts and a timed rehearsal script.</p>
+            </div>
+            <div class="tab-group" id="videoSelectorTabs">
+              <button class="tab-btn active" data-video="video1">Video 1: Safe Beacon</button>
+              <button class="tab-btn" data-video="video2">Video 2: Ũrũmwe & Gender</button>
+              <button class="tab-btn" data-video="video3">Video 3: ElimuBora</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 id="videoTitleDisplay" class="video-main-title"></h3>
+
+            <!-- Video Player & URL Config -->
+            <div class="video-layout">
+              <div class="video-player-box">
+                <div id="videoEmbedContainer" class="embed-frame"></div>
+                <div class="workspace-only form-row mt-sm">
+                  <label for="videoUrlInput">YouTube / Video Embed URL</label>
+                  <input type="url" id="videoUrlInput" class="form-control" placeholder="https://www.youtube.com/watch?v=..." />
+                </div>
+              </div>
+
+              <!-- Trilingual Abstract Box -->
+              <div class="abstract-box">
+                <div class="card-toolbar">
+                  <strong>Companion Trilingual Abstract</strong>
+                  <div class="tab-group tab-sm" id="abstractLangTabs">
+                    <button class="tab-btn active" data-ablang="en">EN</button>
+                    <button class="tab-btn" data-ablang="sw">SW</button>
+                    <button class="tab-btn" data-ablang="ki">KI</button>
+                  </div>
+                </div>
+                <textarea id="abstractEditor" class="editor-area workspace-only" rows="10"></textarea>
+                <p id="abstractPreview" class="abstract-preview examiner-only"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 20-Minute Rehearsal Teleprompter -->
+          <div class="card teleprompter-card">
+            <div class="teleprompter-header">
+              <div>
+                <h3>20-Minute Rehearsal Teleprompter</h3>
+                <p class="muted-text">Pace target: ~125 words/min • Pause 2 seconds at every [PAUSE] cue</p>
+              </div>
+              <div class="timer-controls">
+                <span id="timerDisplay" class="timer-readout">00:00 / 20:00</span>
+                <button id="timerStartBtn" class="btn btn-gold btn-sm">Start</button>
+                <button id="timerResetBtn" class="btn btn-outline btn-sm">Reset</button>
+                <button id="fontDownBtn" class="btn btn-outline btn-sm" title="Decrease font">A-</button>
+                <button id="fontUpBtn" class="btn btn-outline btn-sm" title="Increase font">A+</button>
+              </div>
+            </div>
+            <div class="progress-track">
+              <div id="timerProgressBar" class="progress-fill gold-fill"></div>
+            </div>
+            <textarea id="scriptEditor" class="teleprompter-editor workspace-only" rows="14"></textarea>
+            <div id="scriptReader" class="teleprompter-reader examiner-only"></div>
+          </div>
+        </section>
+
+        <!-- SECTION 05: PHOTOGRAPHIC ESSAY -->
+        <section id="section-photo-essay" class="view-section">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Deliverable (ix): Photographic Essay</h2>
+              <p class="section-desc" id="photoEssayTheme"></p>
+            </div>
+          </div>
+
+          <div class="card workspace-only">
+            <h3>Add Original Photograph to Essay</h3>
+            <form id="addPhotoForm" class="photo-form">
+              <div class="form-row">
+                <label for="photoTitleInput">Photo Title</label>
+                <input type="text" id="photoTitleInput" class="form-control" required placeholder="e.g., Morning Commute Along Kiaora Road" />
+              </div>
+              <div class="form-row">
+                <label for="photoUrlInput">Image Path/URL (or Upload File Below)</label>
+                <input type="text" id="photoUrlInput" class="form-control" placeholder="assets/photos/photo-01.jpg" />
+              </div>
+              <div class="form-row">
+                <label for="photoFileInput">Upload Image File (Optional — saves in browser)</label>
+                <input type="file" id="photoFileInput" accept="image/*" class="form-control" />
+              </div>
+              <div class="form-row full-width">
+                <label for="photoCaptionInput">Analytical Caption (50–80 words)</label>
+                <textarea id="photoCaptionInput" class="form-control" rows="3" required placeholder="Explain context, human impact, and significance..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-navy">Add Photo to Gallery</button>
+            </form>
+          </div>
+
+          <div id="photoGalleryGrid" class="photo-grid"></div>
+        </section>
+
+        <!-- SECTION 06: 5 ONLINE ACCOUNTS -->
+        <section id="section-digital-presence" class="view-section">
+          <h2 class="section-title">Deliverable (x): Five Professionally Relevant Online Accounts</h2>
+          <p class="section-desc">Live links and verification status for your curated digital footprint dossier.</p>
+          <div id="accountsGrid" class="accounts-grid"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+<script src="./data/portfolio-data.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
